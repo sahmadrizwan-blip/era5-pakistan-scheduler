@@ -130,18 +130,16 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-11":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-11-27T14:57:30Z",
+"sub":"2026-11-29T11:43:02Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-11-27/6a5e8091bc736a54b408243ddeea5216.grib",
 "size":342530292,
 "md5":"5ccec03253b8e52c22a731b275e4fb80",
 "fin":"2026-11-27T23:10:47Z",
 "terr":"2026-11-29T02:46:05Z Drive chunk upload failed repeatedly",
-"chk":"2026-11-27T23:10:46Z",
-"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
-"retry_at":"2026-11-29T06:46:05Z"
+"rid":"462e4c99-3252-45d7-9597-c6432fe65f08"
 },
 "ml:2026-01-12":{
 "s":"ready",
@@ -152,10 +150,10 @@
 "size":343809144,
 "md5":"4069c8db69c9e4476488636eb2a19e68",
 "fin":"2026-11-28T04:50:33Z",
-"terr":"2026-11-29T02:58:07Z Drive chunk upload failed repeatedly",
+"terr":"2026-11-29T11:33:47Z MD5 mismatch (ab89f4b92c04204ee4ac58474fa9d2c7 != 4069c8db69c9e4476488636eb2a19e68); deleted, will retry",
 "rid":"23879d10-fea1-49df-a361-416761bc239c",
 "chk":"2026-11-28T04:50:33Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-13":{
 "s":"failed",
@@ -181,7 +179,9 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-11-28/1c9bd50578fbce254fbd5bfb8c33506f.grib",
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
-"fin":"2026-11-28T13:50:11Z"
+"fin":"2026-11-28T13:50:11Z",
+"terr":"2026-11-29T11:34:45Z MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
+"tatt":1
 },
 "ml:2026-01-15":{
 "s":"ready",
@@ -193,6 +193,8 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-11-28/fd3940650cc2054d4fc9332b9254a29.grib",
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
-"fin":"2026-11-28T21:29:37Z"
+"fin":"2026-11-28T21:29:37Z",
+"terr":"2026-11-29T11:36:44Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
+"tatt":1
 }
 }
