@@ -145,8 +145,8 @@
 "retry_at":"2026-12-03T19:34:35Z"
 },
 "ml:2026-01-12":{
-"s":"ready",
-"att":3,
+"s":"failed",
+"att":2,
 "cov_checked":true,
 "sub":"2026-12-01T14:43:00Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-01/7c6207c04f9d2c9eecb756987ad38a15.grib",
@@ -154,9 +154,10 @@
 "md5":"4069c8db69c9e4476488636eb2a19e68",
 "fin":"2026-12-02T12:35:08Z",
 "terr":"2026-12-04T09:03:06Z Drive chunk upload failed repeatedly",
-"rid":"a011a30e-e033-46f8-a41e-4e7f59bb75e8",
 "chk":"2026-12-02T12:35:07Z",
-"tatt":2
+"tatt":2,
+"err":"CDS result expired before it was transferred",
+"retry_at":"2026-12-04T21:41:49Z"
 },
 "ml:2026-01-13":{
 "s":"failed",
@@ -182,10 +183,10 @@
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
 "fin":"2026-12-03T15:34:26Z",
-"terr":"2026-12-04T09:15:14Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-04T17:55:07Z Drive chunk upload failed repeatedly",
 "rid":"7b1cd3e6-00b0-463c-a3b7-6631502ce72f",
 "chk":"2026-12-03T15:34:25Z",
-"tatt":2
+"tatt":3
 },
 "ml:2026-01-15":{
 "s":"ready",
