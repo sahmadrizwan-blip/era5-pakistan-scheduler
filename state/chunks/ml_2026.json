@@ -130,19 +130,17 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-11":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-11-29T11:43:02Z",
+"sub":"2026-12-05T00:48:13Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-11-27/6a5e8091bc736a54b408243ddeea5216.grib",
 "size":342530292,
 "md5":"5ccec03253b8e52c22a731b275e4fb80",
 "fin":"2026-11-29T19:28:18Z",
 "terr":"2026-12-02T12:43:19Z Drive chunk upload failed repeatedly",
-"chk":"2026-11-29T19:28:18Z",
 "tatt":3,
-"err":"CDS result expired before it was transferred",
-"retry_at":"2026-12-03T19:34:35Z"
+"rid":"161da448-2dd9-47c5-93af-53054ce580b3"
 },
 "ml:2026-01-12":{
 "s":"failed",
@@ -183,10 +181,10 @@
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
 "fin":"2026-12-03T15:34:26Z",
-"terr":"2026-12-04T17:55:07Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-05T00:39:51Z MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
 "rid":"7b1cd3e6-00b0-463c-a3b7-6631502ce72f",
 "chk":"2026-12-03T15:34:25Z",
-"tatt":3
+"tatt":4
 },
 "ml:2026-01-15":{
 "s":"ready",
@@ -197,8 +195,9 @@
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-04T08:50:49Z",
-"terr":"2026-12-01T00:14:05Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-05T00:41:51Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
 "rid":"1c90b7d0-a8d9-48a2-b7bf-1042877bac48",
-"chk":"2026-12-04T08:50:48Z"
+"chk":"2026-12-04T08:50:48Z",
+"tatt":1
 }
 }
