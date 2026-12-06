@@ -130,7 +130,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-11":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-05T00:48:13Z",
@@ -138,10 +138,10 @@
 "size":342530292,
 "md5":"5ccec03253b8e52c22a731b275e4fb80",
 "fin":"2026-12-05T08:43:47Z",
-"terr":"2026-12-05T17:59:16Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"161da448-2dd9-47c5-93af-53054ce580b3",
-"chk":"2026-12-05T08:43:46Z"
+"terr":"2026-12-06T05:46:12Z Drive chunk upload failed repeatedly",
+"chk":"2026-12-05T08:43:46Z",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-06T11:46:12Z"
 },
 "ml:2026-01-12":{
 "s":"failed",
@@ -188,7 +188,7 @@
 "retry_at":"2026-12-05T12:47:53Z"
 },
 "ml:2026-01-15":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-03T15:53:16Z",
@@ -196,9 +196,9 @@
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-04T08:50:49Z",
-"terr":"2026-12-05T23:50:57Z Drive GET https://www.googleapis.com/drive/v3/files/1KSx51nktn88Yxo50XskVQRmcky5IdEAl failed after retries",
-"rid":"1c90b7d0-a8d9-48a2-b7bf-1042877bac48",
+"terr":"2026-12-06T05:34:44Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
 "chk":"2026-12-04T08:50:48Z",
-"tatt":4
+"err":"transfer failed repeatedly: MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
+"retry_at":"2026-12-06T09:34:44Z"
 }
 }
