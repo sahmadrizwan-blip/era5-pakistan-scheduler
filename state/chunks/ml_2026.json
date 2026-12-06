@@ -196,9 +196,9 @@
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-04T08:50:49Z",
-"terr":"2026-12-05T17:43:34Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
+"terr":"2026-12-05T23:50:57Z Drive GET https://www.googleapis.com/drive/v3/files/1KSx51nktn88Yxo50XskVQRmcky5IdEAl failed after retries",
 "rid":"1c90b7d0-a8d9-48a2-b7bf-1042877bac48",
 "chk":"2026-12-04T08:50:48Z",
-"tatt":3
+"tatt":4
 }
 }

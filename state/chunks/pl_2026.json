@@ -1229,7 +1229,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "pl:2026-02:g01":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-04T09:15:25Z",
@@ -1237,10 +1237,10 @@
 "size":407869056,
 "md5":"286747d1157d55c9fd355455aaeedab",
 "fin":"2026-12-04T17:41:07Z",
-"terr":"2026-12-05T17:50:33Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"bc17c150-ba7d-4d7a-983b-2edf5ccbf149",
-"chk":"2026-12-04T17:41:05Z"
+"terr":"2026-12-06T00:09:47Z MD5 mismatch (33dd4b200892fa8256ff6710a7c9fce7 != 286747d1157d55c9fd355455aaeedab); deleted, will retry",
+"chk":"2026-12-04T17:41:05Z",
+"err":"transfer failed repeatedly: MD5 mismatch (33dd4b200892fa8256ff6710a7c9fce7 != 286747d1157d55c9fd355455aaeedab); deleted, will retry",
+"retry_at":"2026-12-06T06:09:47Z"
 },
 "pl:2026-02:g02":{
 "s":"ready",
@@ -1257,18 +1257,16 @@
 "chk":"2026-12-05T08:43:47Z"
 },
 "pl:2026-02:g03":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-01T14:42:52Z",
+"sub":"2026-12-06T00:09:56Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-01/aa9cab4ed82d395638557d24cec6f286.grib",
 "size":407869056,
 "md5":"985a53e0492951a56d1f2aff535feea2",
 "fin":"2026-12-02T12:35:09Z",
 "terr":"2026-12-05T08:46:58Z Drive GET https://www.googleapis.com/drive/v3/files failed after retries",
-"chk":"2026-12-02T12:35:08Z",
-"err":"transfer failed repeatedly: Drive GET https://www.googleapis.com/drive/v3/files failed after retries",
-"retry_at":"2026-12-05T12:46:58Z"
+"rid":"0c8e985d-764e-4945-be97-ce5640632724"
 },
 "pl:2026-02:g04":{
 "s":"failed",
@@ -1294,10 +1292,10 @@
 "size":331653312,
 "md5":"74962c7983d715e18fc1133a10561667",
 "fin":"2026-12-04T08:50:49Z",
-"terr":"2026-12-05T17:44:39Z MD5 mismatch (6c918c928f0603920120dd4c2c0c194b != 74962c7983d715e18fc1133a10561667); deleted, will retry",
+"terr":"2026-12-06T00:05:11Z Drive chunk upload failed repeatedly",
 "rid":"5e0d18de-d2f5-49c1-a0b0-6523297f2db6",
 "chk":"2026-12-04T08:50:49Z",
-"tatt":3
+"tatt":4
 },
 "pl:2026-02:g06":{
 "s":"failed",
