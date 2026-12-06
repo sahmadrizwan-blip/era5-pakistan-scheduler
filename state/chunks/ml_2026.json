@@ -130,18 +130,16 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-11":{
-"s":"failed",
-"att":3,
+"s":"submitted",
+"att":4,
 "cov_checked":true,
-"sub":"2026-12-05T00:48:13Z",
+"sub":"2026-12-06T15:17:47Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-05/41308dc3a7c820e9055a638e886efd3c.grib",
 "size":342530292,
 "md5":"5ccec03253b8e52c22a731b275e4fb80",
 "fin":"2026-12-05T08:43:47Z",
 "terr":"2026-12-06T05:46:12Z Drive chunk upload failed repeatedly",
-"chk":"2026-12-05T08:43:46Z",
-"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
-"retry_at":"2026-12-06T11:46:12Z"
+"rid":"b077e773-bc93-41aa-b61c-759ff53d4984"
 },
 "ml:2026-01-12":{
 "s":"failed",
