@@ -1332,8 +1332,10 @@
    },
    "created": "2026-12-05T00:48:06.023240",
    "ds": "reanalysis-era5-complete",
+   "fid": "1ff-Rf2EtGO_mgbzW-un0krNJQFDTrf0o",
    "fin": "2026-12-05T01:20:22.301521",
    "md5": "5ccec03253b8e52c22a731b275e4fb80",
+   "pulled": true,
    "req": {
     "area": "37.5/60.5/23.5/78",
     "class": "ea",
@@ -16487,5 +16489,5 @@
   }
  },
  "jobs_scanned_until": "2026-12-05T00:48:06.023240",
- "licences_checked": "2026-12-05T17:42:01Z"
+ "licences_checked": "2026-12-06T22:25:58Z"
 }
