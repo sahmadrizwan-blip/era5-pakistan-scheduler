@@ -143,16 +143,18 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-12":{
-"s":"submitted",
+"s":"ready",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-08T15:38:39Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-06/3c3bdfc7792ad6362518ed1490544567.grib",
 "size":343809144,
 "md5":"4069c8db69c9e4476488636eb2a19e68",
-"fin":"2026-12-07T03:42:18Z",
-"terr":"2026-12-08T04:16:13Z Drive chunk upload failed repeatedly",
-"rid":"991aef02-dfb6-4d1c-b140-8b6047dec7db"
+"fin":"2026-12-09T01:22:48Z",
+"terr":"2026-12-09T01:41:59Z MD5 mismatch (ab89f4b92c04204ee4ac58474fa9d2c7 != 4069c8db69c9e4476488636eb2a19e68); deleted, will retry",
+"rid":"991aef02-dfb6-4d1c-b140-8b6047dec7db",
+"chk":"2026-12-09T01:22:48Z",
+"tatt":1
 },
 "ml:2026-01-13":{
 "s":"ready",
@@ -163,24 +165,22 @@
 "size":342178203,
 "md5":"8063af7796ce570eb4e1839558451d36",
 "fin":"2026-12-08T03:57:39Z",
-"terr":"2026-12-02T12:58:31Z Drive chunk upload failed repeatedly",
-"tatt":2,
+"terr":"2026-12-09T01:35:56Z MD5 mismatch (57d3fde906722069448b4207c804169a != 8063af7796ce570eb4e1839558451d36); deleted, will retry",
+"tatt":3,
 "rid":"4cdb3cfe-e9ce-4bbe-84c0-169ef5dacbdf",
 "chk":"2026-12-08T03:57:39Z"
 },
 "ml:2026-01-14":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-02T12:58:49Z",
+"sub":"2026-12-09T01:45:19Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-02/4aa4b5fcc138cc5ae04bbd81135a9cd8.grib",
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
 "fin":"2026-12-03T15:34:26Z",
 "terr":"2026-12-05T08:47:53Z MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
-"chk":"2026-12-03T15:34:25Z",
-"err":"transfer failed repeatedly: MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
-"retry_at":"2026-12-05T12:47:53Z"
+"rid":"f5a3e3cb-3ba3-4a69-9d3f-d93485c4e2f2"
 },
 "ml:2026-01-15":{
 "s":"failed",

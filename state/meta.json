@@ -2424,7 +2424,7 @@
     ]
    },
    "size": null,
-   "status": "accepted",
+   "status": "successful",
    "url": null
   },
   "218a5397-db79-41b3-bf1b-384472f810b4": {
@@ -5339,8 +5339,10 @@
    },
    "created": "2026-12-06T22:45:10.325864",
    "ds": "reanalysis-era5-complete",
+   "fid": "1lDJD_0UCt8EKntyLrtx0ElPEZkUVzQQY",
    "fin": "2026-12-06T23:16:16.245800",
    "md5": "4069c8db69c9e4476488636eb2a19e68",
+   "pulled": true,
    "req": {
     "area": "37.5/60.5/23.5/78",
     "class": "ea",
