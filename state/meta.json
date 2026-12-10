@@ -1031,8 +1031,10 @@
    },
    "created": "2026-12-06T00:09:49.729527",
    "ds": "reanalysis-era5-pressure-levels",
+   "fid": "1vDVj6HpWsOEZAIxqRMGCiWWKSW0hKmKI",
    "fin": "2026-12-06T01:19:00.157978",
    "md5": "985a53e0492951a56d1f2aff535feea2",
+   "pulled": true,
    "req": {
     "area": [
      37.5,
