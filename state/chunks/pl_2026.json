@@ -1265,10 +1265,10 @@
 "size":407869056,
 "md5":"985a53e0492951a56d1f2aff535feea2",
 "fin":"2026-12-09T01:22:49Z",
-"terr":"2026-12-10T04:31:22Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-10T20:05:28Z Drive chunk upload failed repeatedly",
 "rid":"67343dff-3675-4138-a1b3-b89dd0726d41",
 "chk":"2026-12-09T01:22:49Z",
-"tatt":2
+"tatt":3
 },
 "pl:2026-02:g04":{
 "s":"ready",
@@ -1293,10 +1293,10 @@
 "size":331653312,
 "md5":"74962c7983d715e18fc1133a10561667",
 "fin":"2026-12-09T13:11:34Z",
-"terr":"2026-12-10T04:37:32Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-10T20:17:46Z Drive chunk upload failed repeatedly",
 "rid":"0397c54e-04d4-4507-b9ba-432d957b10ef",
 "chk":"2026-12-09T13:11:33Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-02:g06":{
 "s":"failed",
