@@ -7794,8 +7794,10 @@
    },
    "created": "2026-12-11T10:20:18.897224",
    "ds": "reanalysis-era5-pressure-levels",
+   "fid": "1rHHW-40FS4iZNYCtuLiwRhEboJGZtAlL",
    "fin": "2026-12-11T11:05:59.685489",
    "md5": "e480bfba87322563ef6a1923520c36a4",
+   "pulled": true,
    "req": {
     "area": [
      37.5,
@@ -17922,5 +17924,5 @@
   }
  },
  "jobs_scanned_until": "2026-12-11T10:20:18.897224",
- "licences_checked": "2026-12-12T03:34:20Z"
+ "licences_checked": "2026-12-13T08:04:05Z"
 }

@@ -164,38 +164,37 @@
 "size":342178203,
 "md5":"8063af7796ce570eb4e1839558451d36",
 "fin":"2026-12-12T03:34:23Z",
-"terr":"2026-12-12T19:31:37Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-13T08:05:56Z MD5 mismatch (57d3fde906722069448b4207c804169a != 8063af7796ce570eb4e1839558451d36); deleted, will retry",
 "rid":"254cd02e-1d01-4a03-b533-b7dbeffae321",
 "chk":"2026-12-12T03:34:23Z",
-"tatt":2
+"tatt":3
 },
 "ml:2026-01-14":{
-"s":"submitted",
+"s":"ready",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-12T19:37:31Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-09/4d5173324bc8ce8987e971b1b21c23f8.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-12/add904052c7081dc5d1b131c3a535491.grib",
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
-"fin":"2026-12-09T13:11:33Z",
-"terr":"2026-12-11T10:08:49Z MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
-"tatt":3,
-"rid":"27c7b24e-1e04-43c0-9bc6-367dd83376aa"
+"fin":"2026-12-13T08:04:06Z",
+"terr":"2026-12-13T08:21:37Z MD5 mismatch (4b6de8f7c52bf310986e14b3ff1ad736 != 5471e421f841d5ba7a8d8bea42fa2013); deleted, will retry",
+"tatt":4,
+"rid":"27c7b24e-1e04-43c0-9bc6-367dd83376aa",
+"chk":"2026-12-13T08:04:06Z"
 },
 "ml:2026-01-15":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-09T13:35:26Z",
+"sub":"2026-12-13T08:25:00Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-09/3c50243f22147e49032ec6181fdb620a.grib",
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-10T04:23:35Z",
 "terr":"2026-12-12T03:40:56Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
-"chk":"2026-12-10T04:23:35Z",
 "tatt":4,
-"err":"CDS result expired before it was transferred",
-"retry_at":"2026-12-12T23:24:44Z"
+"rid":"9496d136-5deb-4c19-b63a-fd1f8294e435"
 },
 "ml:2026-01-16":{
 "s":"ready",
@@ -208,7 +207,7 @@
 "size":344719719,
 "md5":"bfcf1c79d804431e79d651b39ad3f391",
 "fin":"2026-12-12T19:13:23Z",
-"terr":"2026-12-12T19:37:13Z Drive chunk upload failed repeatedly",
-"tatt":1
+"terr":"2026-12-13T08:12:32Z Drive chunk upload failed repeatedly",
+"tatt":2
 }
 }

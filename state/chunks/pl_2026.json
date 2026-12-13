@@ -1255,32 +1255,30 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "pl:2026-02:g03":{
-"s":"submitted",
+"s":"dead",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-12T19:37:22Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-06/b7a0e7db47f151e5599d5c457e276a26.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-12/d7fb8ab8aa9188c1bed0d3dd06f3fbf9.grib",
 "size":407869056,
 "md5":"985a53e0492951a56d1f2aff535feea2",
-"fin":"2026-12-09T01:22:49Z",
-"terr":"2026-12-11T10:08:30Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"56d51cde-5b8d-4ef2-a04c-8449616cf112"
+"fin":"2026-12-13T08:04:07Z",
+"terr":"2026-12-13T08:24:44Z MD5 mismatch (4c609234846702717cfebe056a6fa2af != 985a53e0492951a56d1f2aff535feea2); deleted, will retry",
+"chk":"2026-12-13T08:04:06Z",
+"err":"transfer failed repeatedly: MD5 mismatch (4c609234846702717cfebe056a6fa2af != 985a53e0492951a56d1f2aff535feea2); deleted, will retry"
 },
 "pl:2026-02:g04":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-09T13:35:18Z",
+"sub":"2026-12-13T08:24:52Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-07/6a4411241b1b54937e3da55716d19eeb.grib",
 "size":407869056,
 "md5":"c14b56fa2df15b3490c9e48748a5969a",
 "fin":"2026-12-10T04:23:37Z",
 "terr":"2026-12-12T03:41:37Z MD5 mismatch (d389a9808fd8fb562f7ce52fa89b1941 != c14b56fa2df15b3490c9e48748a5969a); deleted, will retry",
-"chk":"2026-12-10T04:23:37Z",
 "tatt":3,
-"err":"CDS result expired before it was transferred",
-"retry_at":"2026-12-12T23:24:47Z"
+"rid":"563729c4-3b2f-4a52-8192-6cb20fe9f922"
 },
 "pl:2026-02:g05":{
 "s":"failed",
@@ -1306,8 +1304,9 @@
 "size":341129680,
 "md5":"71119fb234c32478e16db7ecf0f39e96",
 "fin":"2026-12-12T19:13:25Z",
-"terr":"2026-12-01T14:22:25Z MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry",
+"terr":"2026-12-13T08:19:30Z Drive chunk upload failed repeatedly",
 "rid":"beb28a31-2ab4-49c8-a1dd-f2d85aaa4990",
-"chk":"2026-12-12T19:13:24Z"
+"chk":"2026-12-12T19:13:24Z",
+"tatt":1
 }
 }
