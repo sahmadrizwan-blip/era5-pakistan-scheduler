@@ -1268,7 +1268,7 @@
 "err":"transfer failed repeatedly: MD5 mismatch (4c609234846702717cfebe056a6fa2af != 985a53e0492951a56d1f2aff535feea2); deleted, will retry"
 },
 "pl:2026-02:g04":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-13T08:24:52Z",
@@ -1276,28 +1276,26 @@
 "size":407869056,
 "md5":"c14b56fa2df15b3490c9e48748a5969a",
 "fin":"2026-12-13T23:58:53Z",
-"terr":"2026-12-14T13:43:13Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"563729c4-3b2f-4a52-8192-6cb20fe9f922",
-"chk":"2026-12-13T23:58:52Z"
+"terr":"2026-12-15T11:16:35Z Drive chunk upload failed repeatedly",
+"chk":"2026-12-13T23:58:52Z",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-15T17:16:35Z"
 },
 "pl:2026-02:g05":{
-"s":"failed",
-"att":3,
+"s":"submitted",
+"att":4,
 "cov_checked":true,
-"sub":"2026-12-14T00:23:16Z",
+"sub":"2026-12-15T11:17:06Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-14/f1f13db9fd2fdd4ab6afc0b3fbb370fc.grib",
 "size":331653312,
 "md5":"74962c7983d715e18fc1133a10561667",
 "fin":"2026-12-14T13:23:10Z",
 "terr":"2026-12-14T13:49:22Z Drive chunk upload failed repeatedly",
-"chk":"2026-12-14T13:23:10Z",
-"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
-"retry_at":"2026-12-14T19:49:22Z"
+"rid":"d69d270e-67fc-4e18-93d9-e1d6d74edf68"
 },
 "pl:2026-02:g06":{
-"s":"ready",
-"att":2,
+"s":"failed",
+"att":1,
 "cov_checked":true,
 "sub":"2026-12-12T03:48:18Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-12/323ba78da6f0408d739831badbec3524.grib",
@@ -1305,8 +1303,9 @@
 "md5":"71119fb234c32478e16db7ecf0f39e96",
 "fin":"2026-12-12T19:13:25Z",
 "terr":"2026-12-14T13:31:43Z MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry",
-"rid":"beb28a31-2ab4-49c8-a1dd-f2d85aaa4990",
 "chk":"2026-12-12T19:13:24Z",
-"tatt":3
+"tatt":3,
+"err":"CDS result expired before it was transferred",
+"retry_at":"2026-12-15T13:10:56Z"
 }
 }
