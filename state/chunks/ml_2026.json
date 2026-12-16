@@ -164,36 +164,36 @@
 "size":342178203,
 "md5":"8063af7796ce570eb4e1839558451d36",
 "fin":"2026-12-16T04:55:48Z",
-"terr":"2026-12-16T05:07:55Z MD5 mismatch (57d3fde906722069448b4207c804169a != 8063af7796ce570eb4e1839558451d36); deleted, will retry",
+"terr":"2026-12-16T16:00:36Z MD5 mismatch (57d3fde906722069448b4207c804169a != 8063af7796ce570eb4e1839558451d36); deleted, will retry",
 "rid":"b4d66bb3-d504-4c40-96d0-c36fcc6393d9",
 "chk":"2026-12-16T04:55:48Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-14":{
-"s":"submitted",
+"s":"ready",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-16T05:13:33Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-12/add904052c7081dc5d1b131c3a535491.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-16/b72e837be5f7ec321b753ce1b8ae3cb8.grib",
 "size":341174547,
 "md5":"5471e421f841d5ba7a8d8bea42fa2013",
-"fin":"2026-12-13T08:04:06Z",
-"terr":"2026-12-14T13:37:31Z Drive chunk upload failed repeatedly",
-"rid":"357f88a7-a20c-4f2e-b4f5-b1bdf625fc66"
+"fin":"2026-12-16T15:47:03Z",
+"terr":"2026-12-16T16:10:04Z Drive DELETE https://www.googleapis.com/drive/v3/files/1V-fPeqydpzLxhxMFUXfC4U5nAekCsFwI failed after retries",
+"rid":"357f88a7-a20c-4f2e-b4f5-b1bdf625fc66",
+"chk":"2026-12-16T15:47:02Z",
+"tatt":1
 },
 "ml:2026-01-15":{
-"s":"failed",
-"att":3,
+"s":"submitted",
+"att":4,
 "cov_checked":true,
-"sub":"2026-12-13T08:25:00Z",
+"sub":"2026-12-16T16:10:21Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-13/2cfa1aea8384c1abb47201e98b9359ea.grib",
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-13T23:58:51Z",
 "terr":"2026-12-14T13:37:48Z MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
-"chk":"2026-12-13T23:58:51Z",
-"err":"transfer failed repeatedly: MD5 mismatch (415f311e9bb05769c603534dda5d6b71 != 7519c841244c3cb77c4ac771c44b63d2); deleted, will retry",
-"retry_at":"2026-12-14T19:37:48Z"
+"rid":"e61f35fe-afdd-4da0-aa68-84c32d7577b0"
 },
 "ml:2026-01-16":{
 "s":"failed",
@@ -221,7 +221,7 @@
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
 "fin":"2026-12-14T13:23:10Z",
-"terr":"2026-12-16T05:07:02Z Drive chunk upload failed repeatedly",
-"tatt":3
+"terr":"2026-12-16T15:59:27Z Drive chunk upload failed repeatedly",
+"tatt":4
 }
 }
