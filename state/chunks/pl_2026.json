@@ -1276,10 +1276,10 @@
 "size":407869056,
 "md5":"c14b56fa2df15b3490c9e48748a5969a",
 "fin":"2026-12-16T15:47:04Z",
-"terr":"2026-12-17T03:25:32Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-17T16:09:55Z MD5 mismatch (d389a9808fd8fb562f7ce52fa89b1941 != c14b56fa2df15b3490c9e48748a5969a); deleted, will retry",
 "rid":"bb367f86-6eb7-4ab1-8124-5d607ffb6fb3",
 "chk":"2026-12-16T15:47:03Z",
-"tatt":2
+"tatt":3
 },
 "pl:2026-02:g05":{
 "s":"dead",
@@ -1295,7 +1295,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "pl:2026-02:g06":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-16T16:10:13Z",
@@ -1303,9 +1303,16 @@
 "size":341129680,
 "md5":"71119fb234c32478e16db7ecf0f39e96",
 "fin":"2026-12-16T22:51:46Z",
-"terr":"2026-12-16T23:19:32Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"45ee689c-36e5-4049-9015-71d0870c5b8f",
-"chk":"2026-12-16T22:51:44Z"
+"terr":"2026-12-17T16:21:06Z Drive chunk upload failed repeatedly",
+"chk":"2026-12-16T22:51:44Z",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-17T20:21:06Z"
+},
+"pl:2026-02:g07":{
+"s":"submitted",
+"att":1,
+"cov_checked":true,
+"rid":"5618699b-be21-46b9-a0c8-e5e0a16c89f4",
+"sub":"2026-12-17T16:21:16Z"
 }
 }
