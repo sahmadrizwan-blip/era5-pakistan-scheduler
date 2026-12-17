@@ -1276,10 +1276,10 @@
 "size":407869056,
 "md5":"c14b56fa2df15b3490c9e48748a5969a",
 "fin":"2026-12-16T15:47:04Z",
-"terr":"2026-12-16T23:07:37Z MD5 mismatch (d389a9808fd8fb562f7ce52fa89b1941 != c14b56fa2df15b3490c9e48748a5969a); deleted, will retry",
+"terr":"2026-12-17T03:25:32Z Drive chunk upload failed repeatedly",
 "rid":"bb367f86-6eb7-4ab1-8124-5d607ffb6fb3",
 "chk":"2026-12-16T15:47:03Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-02:g05":{
 "s":"ready",
@@ -1290,10 +1290,10 @@
 "size":331653312,
 "md5":"74962c7983d715e18fc1133a10561667",
 "fin":"2026-12-16T04:55:49Z",
-"terr":"2026-12-16T23:06:37Z MD5 mismatch (6c918c928f0603920120dd4c2c0c194b != 74962c7983d715e18fc1133a10561667); deleted, will retry",
+"terr":"2026-12-17T03:13:48Z Drive chunk upload failed repeatedly",
 "rid":"d69d270e-67fc-4e18-93d9-e1d6d74edf68",
 "chk":"2026-12-16T04:55:49Z",
-"tatt":3
+"tatt":4
 },
 "pl:2026-02:g06":{
 "s":"ready",
