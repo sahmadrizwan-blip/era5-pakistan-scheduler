@@ -182,7 +182,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-15":{
-"s":"ready",
+"s":"dead",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-16T16:10:21Z",
@@ -190,10 +190,9 @@
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-16T22:51:44Z",
-"terr":"2026-12-18T00:07:14Z Drive GET https://www.googleapis.com/drive/v3/files failed after retries",
-"rid":"e61f35fe-afdd-4da0-aa68-84c32d7577b0",
+"terr":"2026-12-18T04:05:32Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-16T22:51:43Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-16":{
 "s":"failed",

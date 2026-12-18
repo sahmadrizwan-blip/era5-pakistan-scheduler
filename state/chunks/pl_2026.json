@@ -1316,6 +1316,8 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-17/9d19297301fe7b95017f7138aca71525.grib",
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
-"fin":"2026-12-17T20:19:37Z"
+"fin":"2026-12-17T20:19:37Z",
+"terr":"2026-12-18T04:11:08Z Drive chunk upload failed repeatedly",
+"tatt":1
 }
 }
