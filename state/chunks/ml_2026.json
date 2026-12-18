@@ -217,8 +217,9 @@
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
 "fin":"2026-12-17T23:45:34Z",
-"terr":"2026-12-16T23:04:37Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-18T10:43:16Z Drive chunk upload failed repeatedly",
 "rid":"bfe456e4-1794-4a43-8098-3f73f776e740",
-"chk":"2026-12-17T23:45:34Z"
+"chk":"2026-12-17T23:45:34Z",
+"tatt":1
 }
 }
