@@ -190,13 +190,13 @@
 "size":344727813,
 "md5":"7519c841244c3cb77c4ac771c44b63d2",
 "fin":"2026-12-16T22:51:44Z",
-"terr":"2026-12-17T20:43:08Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-18T00:07:14Z Drive GET https://www.googleapis.com/drive/v3/files failed after retries",
 "rid":"e61f35fe-afdd-4da0-aa68-84c32d7577b0",
 "chk":"2026-12-16T22:51:43Z",
-"tatt":3
+"tatt":4
 },
 "ml:2026-01-16":{
-"s":"ready",
+"s":"failed",
 "att":1,
 "cov_checked":true,
 "sub":"2026-12-17T16:21:23Z",
@@ -204,21 +204,22 @@
 "size":344719719,
 "md5":"bfcf1c79d804431e79d651b39ad3f391",
 "fin":"2026-12-17T20:19:33Z",
-"terr":"2026-12-14T13:29:57Z MD5 mismatch (43f795a3ed8dc01e9994facaf607be1b != bfcf1c79d804431e79d651b39ad3f391); deleted, will retry",
-"tatt":4,
-"rid":"628493b4-69dd-43c8-8983-49e3eff93a0f",
-"chk":"2026-12-17T20:19:33Z"
+"terr":"2026-12-18T00:13:25Z Drive chunk upload failed repeatedly",
+"chk":"2026-12-17T20:19:33Z",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-18T02:13:25Z"
 },
 "ml:2026-01-17":{
-"s":"submitted",
+"s":"ready",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-17T20:43:24Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-14/bbaa3da7e850c1b301483ec299d81ea8.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-17/a743897c5040088d80001d81d8371c00.grib",
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
-"fin":"2026-12-14T13:23:10Z",
+"fin":"2026-12-17T23:45:34Z",
 "terr":"2026-12-16T23:04:37Z Drive chunk upload failed repeatedly",
-"rid":"bfe456e4-1794-4a43-8098-3f73f776e740"
+"rid":"bfe456e4-1794-4a43-8098-3f73f776e740",
+"chk":"2026-12-17T23:45:34Z"
 }
 }
