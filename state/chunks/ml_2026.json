@@ -233,8 +233,8 @@
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-19T00:03:50Z",
-"terr":"2026-12-19T16:05:58Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
-"tatt":3
+"terr":"2026-12-19T19:53:03Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
+"tatt":4
 },
 "ml:2026-01-19":{
 "s":"ready",
@@ -247,14 +247,15 @@
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
 "fin":"2026-12-19T11:24:36Z",
-"terr":"2026-12-19T16:11:54Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
-"tatt":1
+"terr":"2026-12-19T19:59:58Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
+"tatt":2
 },
 "ml:2026-01-20":{
 "s":"submitted",
 "att":1,
 "cov_checked":true,
 "rid":"5939d43c-1b6b-4056-8a91-c738e2184bf5",
-"sub":"2026-12-19T16:23:32Z"
+"sub":"2026-12-19T16:23:32Z",
+"chk":"2026-12-19T19:39:53Z"
 }
 }
