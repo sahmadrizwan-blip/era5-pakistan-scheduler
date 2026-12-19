@@ -1294,7 +1294,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "pl:2026-02:g06":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-17T20:43:17Z",
@@ -1302,22 +1302,23 @@
 "size":341129680,
 "md5":"71119fb234c32478e16db7ecf0f39e96",
 "fin":"2026-12-17T23:45:37Z",
-"terr":"2026-12-19T05:40:57Z MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry",
-"rid":"22e4ce4d-1173-4744-b08a-98e136dd6971",
+"terr":"2026-12-19T11:30:18Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-17T23:45:36Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-19T17:30:18Z"
 },
 "pl:2026-02:g07":{
-"s":"submitted",
+"s":"ready",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-19T05:58:22Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-17/9d19297301fe7b95017f7138aca71525.grib",
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
-"fin":"2026-12-17T20:19:37Z",
+"fin":"2026-12-19T11:24:37Z",
 "terr":"2026-12-19T00:11:08Z Drive chunk upload failed repeatedly",
-"rid":"21653ad2-583c-4d8d-a48f-e4ff1ba3826e"
+"rid":"21653ad2-583c-4d8d-a48f-e4ff1ba3826e",
+"chk":"2026-12-19T11:24:37Z"
 },
 "pl:2026-03:g00":{
 "s":"ready",
@@ -1330,8 +1331,8 @@
 "size":451569312,
 "md5":"cd735f64ec922310567808c946af0172",
 "fin":"2026-12-18T20:42:30Z",
-"terr":"2026-12-19T05:52:13Z Drive chunk upload failed repeatedly",
-"tatt":2
+"terr":"2026-12-19T11:35:51Z MD5 mismatch (563cb8a1ffc0c1055bf6762a7f70f86a != cd735f64ec922310567808c946af0172); deleted, will retry",
+"tatt":3
 },
 "pl:2026-03:g01":{
 "s":"ready",
@@ -1343,6 +1344,15 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-18/1ba192d97b0b8c0b5cc8bd626fd1b17e.grib",
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
-"fin":"2026-12-19T00:03:51Z"
+"fin":"2026-12-19T00:03:51Z",
+"terr":"2026-12-19T11:48:33Z Drive chunk upload failed repeatedly",
+"tatt":1
+},
+"pl:2026-03:g02":{
+"s":"submitted",
+"att":1,
+"cov_checked":true,
+"rid":"95448a16-bec7-4150-ada2-6869023398a3",
+"sub":"2026-12-19T11:48:41Z"
 }
 }
