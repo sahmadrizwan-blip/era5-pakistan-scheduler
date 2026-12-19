@@ -217,24 +217,24 @@
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
 "fin":"2026-12-19T15:59:14Z",
-"terr":"2026-12-19T16:17:49Z MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry",
+"terr":"2026-12-19T22:56:51Z MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry",
 "rid":"8f14ccaa-6178-4b33-a51c-91ff6952fcb6",
 "chk":"2026-12-19T15:59:14Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-18":{
-"s":"ready",
+"s":"failed",
 "att":1,
 "cov_checked":true,
-"rid":"a73432ab-4b6f-46ea-922f-f2c5a408b63b",
 "sub":"2026-12-18T20:59:42Z",
 "chk":"2026-12-19T00:03:50Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-18/781d6f30520df5d51eb36f050eabcb0c.grib",
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-19T00:03:50Z",
-"terr":"2026-12-19T19:53:03Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
-"tatt":4
+"terr":"2026-12-19T22:45:00Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
+"err":"transfer failed repeatedly: MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
+"retry_at":"2026-12-20T00:45:00Z"
 },
 "ml:2026-01-19":{
 "s":"ready",
@@ -247,8 +247,8 @@
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
 "fin":"2026-12-19T11:24:36Z",
-"terr":"2026-12-19T19:59:58Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
-"tatt":2
+"terr":"2026-12-19T22:50:56Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
+"tatt":3
 },
 "ml:2026-01-20":{
 "s":"submitted",
@@ -256,6 +256,6 @@
 "cov_checked":true,
 "rid":"5939d43c-1b6b-4056-8a91-c738e2184bf5",
 "sub":"2026-12-19T16:23:32Z",
-"chk":"2026-12-19T19:39:53Z"
+"chk":"2026-12-19T22:43:46Z"
 }
 }
