@@ -195,7 +195,7 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-16":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-18T16:43:29Z",
@@ -203,22 +203,24 @@
 "size":344719719,
 "md5":"bfcf1c79d804431e79d651b39ad3f391",
 "fin":"2026-12-18T20:42:30Z",
-"terr":"2026-12-19T11:34:02Z MD5 mismatch (43f795a3ed8dc01e9994facaf607be1b != bfcf1c79d804431e79d651b39ad3f391); deleted, will retry",
-"rid":"c91b5610-4bdf-4638-afbe-c463ab180ff5",
+"terr":"2026-12-19T15:59:57Z MD5 mismatch (43f795a3ed8dc01e9994facaf607be1b != bfcf1c79d804431e79d651b39ad3f391); deleted, will retry",
 "chk":"2026-12-18T20:42:29Z",
-"tatt":4
+"err":"transfer failed repeatedly: MD5 mismatch (43f795a3ed8dc01e9994facaf607be1b != bfcf1c79d804431e79d651b39ad3f391); deleted, will retry",
+"retry_at":"2026-12-19T19:59:57Z"
 },
 "ml:2026-01-17":{
-"s":"submitted",
+"s":"ready",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-19T11:48:49Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-17/a743897c5040088d80001d81d8371c00.grib",
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
-"fin":"2026-12-17T23:45:34Z",
-"terr":"2026-12-19T05:40:24Z Drive chunk upload failed repeatedly",
-"rid":"8f14ccaa-6178-4b33-a51c-91ff6952fcb6"
+"fin":"2026-12-19T15:59:14Z",
+"terr":"2026-12-19T16:17:49Z MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry",
+"rid":"8f14ccaa-6178-4b33-a51c-91ff6952fcb6",
+"chk":"2026-12-19T15:59:14Z",
+"tatt":1
 },
 "ml:2026-01-18":{
 "s":"ready",
@@ -231,8 +233,8 @@
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-19T00:03:50Z",
-"terr":"2026-12-19T11:42:22Z Drive chunk upload failed repeatedly",
-"tatt":2
+"terr":"2026-12-19T16:05:58Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
+"tatt":3
 },
 "ml:2026-01-19":{
 "s":"ready",
@@ -244,6 +246,15 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-19/16646fa34b1f3eed523669f774e2a064.grib",
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
-"fin":"2026-12-19T11:24:36Z"
+"fin":"2026-12-19T11:24:36Z",
+"terr":"2026-12-19T16:11:54Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
+"tatt":1
+},
+"ml:2026-01-20":{
+"s":"submitted",
+"att":1,
+"cov_checked":true,
+"rid":"5939d43c-1b6b-4056-8a91-c738e2184bf5",
+"sub":"2026-12-19T16:23:32Z"
 }
 }
