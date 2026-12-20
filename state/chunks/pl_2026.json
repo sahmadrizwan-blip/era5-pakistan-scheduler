@@ -1308,18 +1308,16 @@
 "tatt":1
 },
 "pl:2026-02:g07":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-19T05:58:22Z",
+"sub":"2026-12-20T19:04:43Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-17/9d19297301fe7b95017f7138aca71525.grib",
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
 "fin":"2026-12-19T11:24:37Z",
 "terr":"2026-12-20T07:37:59Z MD5 mismatch (7103ae7d865dc8d1302ab990365fd110 != d7ea10161857e9737d2b4c0e7011072c); deleted, will retry",
-"chk":"2026-12-19T11:24:37Z",
-"err":"transfer failed repeatedly: MD5 mismatch (7103ae7d865dc8d1302ab990365fd110 != d7ea10161857e9737d2b4c0e7011072c); deleted, will retry",
-"retry_at":"2026-12-20T11:37:59Z"
+"rid":"4c6cc6bd-deaa-4284-9897-58ef42c4943d"
 },
 "pl:2026-03:g00":{
 "s":"failed",
