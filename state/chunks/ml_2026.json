@@ -209,7 +209,7 @@
 "tatt":1
 },
 "ml:2026-01-17":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-19T11:48:49Z",
@@ -217,10 +217,10 @@
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
 "fin":"2026-12-19T15:59:14Z",
-"terr":"2026-12-20T07:39:44Z MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry",
-"rid":"8f14ccaa-6178-4b33-a51c-91ff6952fcb6",
+"terr":"2026-12-20T14:16:17Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-19T15:59:14Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-20T20:16:17Z"
 },
 "ml:2026-01-18":{
 "s":"failed",
@@ -261,7 +261,7 @@
 "size":342546480,
 "md5":"1a7aa9076b343e56db1ce82afbe28fc6",
 "fin":"2026-12-20T01:38:52Z",
-"terr":"2026-12-20T07:45:57Z MD5 mismatch (3ca03160dc92960a4859e4d67581e509 != 1a7aa9076b343e56db1ce82afbe28fc6); deleted, will retry",
-"tatt":1
+"terr":"2026-12-20T14:22:36Z MD5 mismatch (3ca03160dc92960a4859e4d67581e509 != 1a7aa9076b343e56db1ce82afbe28fc6); deleted, will retry",
+"tatt":2
 }
 }

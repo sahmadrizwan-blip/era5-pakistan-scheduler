@@ -1350,18 +1350,18 @@
 "retry_at":"2026-12-20T03:44:59Z"
 },
 "pl:2026-03:g02":{
-"s":"ready",
+"s":"failed",
 "att":1,
 "cov_checked":true,
-"rid":"95448a16-bec7-4150-ada2-6869023398a3",
 "sub":"2026-12-19T11:48:41Z",
 "chk":"2026-12-19T15:59:14Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-19/8cc7f52ff48225459e5da8010594e03e.grib",
 "size":451569312,
 "md5":"4750e334a1fd00585efcd9072612b1b9",
 "fin":"2026-12-19T15:59:15Z",
-"terr":"2026-12-20T07:45:31Z Drive chunk upload failed repeatedly",
-"tatt":4
+"terr":"2026-12-20T14:22:16Z Drive chunk upload failed repeatedly",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-20T16:22:16Z"
 },
 "pl:2026-03:g03":{
 "s":"ready",
@@ -1374,7 +1374,7 @@
 "size":451569312,
 "md5":"fd61b06d14b8fdbff44aaeda11b0f068",
 "fin":"2026-12-20T01:38:53Z",
-"terr":"2026-12-20T07:51:26Z Drive chunk upload failed repeatedly",
-"tatt":1
+"terr":"2026-12-20T14:28:14Z Drive chunk upload failed repeatedly",
+"tatt":2
 }
 }
