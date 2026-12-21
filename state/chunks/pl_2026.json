@@ -1302,10 +1302,10 @@
 "size":341129680,
 "md5":"71119fb234c32478e16db7ecf0f39e96",
 "fin":"2026-12-20T07:31:19Z",
-"terr":"2026-12-20T07:57:10Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-21T07:54:53Z MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry",
 "rid":"d54d1fc3-1b29-4b49-8f64-1a9232288547",
 "chk":"2026-12-20T07:31:18Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-02:g07":{
 "s":"ready",
@@ -1316,9 +1316,10 @@
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
 "fin":"2026-12-20T22:04:31Z",
-"terr":"2026-12-20T07:37:59Z MD5 mismatch (7103ae7d865dc8d1302ab990365fd110 != d7ea10161857e9737d2b4c0e7011072c); deleted, will retry",
+"terr":"2026-12-21T08:06:26Z Drive chunk upload failed repeatedly",
 "rid":"4c6cc6bd-deaa-4284-9897-58ef42c4943d",
-"chk":"2026-12-20T22:04:31Z"
+"chk":"2026-12-20T22:04:31Z",
+"tatt":1
 },
 "pl:2026-03:g00":{
 "s":"ready",
@@ -1334,16 +1335,17 @@
 "chk":"2026-12-21T01:26:12Z"
 },
 "pl:2026-03:g01":{
-"s":"submitted",
+"s":"ready",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-21T01:50:47Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-18/1ba192d97b0b8c0b5cc8bd626fd1b17e.grib",
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
-"fin":"2026-12-19T00:03:51Z",
+"fin":"2026-12-21T07:37:58Z",
 "terr":"2026-12-20T01:44:59Z MD5 mismatch (a372d26e833cb682590e9fd8757a2a71 != 9e1ac14f2acf3e139196c3b13598d70b); deleted, will retry",
-"rid":"2be5cd7a-1c24-49a5-95f0-1d38ee4028f7"
+"rid":"2be5cd7a-1c24-49a5-95f0-1d38ee4028f7",
+"chk":"2026-12-21T07:37:57Z"
 },
 "pl:2026-03:g02":{
 "s":"failed",
@@ -1360,17 +1362,17 @@
 "retry_at":"2026-12-20T16:22:16Z"
 },
 "pl:2026-03:g03":{
-"s":"ready",
+"s":"failed",
 "att":1,
 "cov_checked":true,
-"rid":"c6c16df3-3922-441e-aa69-19442f6340c1",
 "sub":"2026-12-19T16:23:24Z",
 "chk":"2026-12-20T01:38:52Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-19/f0f9fabde3388f74daf71c014b6ba66a.grib",
 "size":451569312,
 "md5":"fd61b06d14b8fdbff44aaeda11b0f068",
 "fin":"2026-12-20T01:38:53Z",
-"terr":"2026-12-21T01:50:38Z Drive chunk upload failed repeatedly",
-"tatt":4
+"terr":"2026-12-21T07:52:15Z Drive chunk upload failed repeatedly",
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-21T09:52:15Z"
 }
 }
