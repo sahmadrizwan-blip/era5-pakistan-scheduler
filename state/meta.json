@@ -7892,8 +7892,10 @@
    },
    "created": "2026-12-19T16:23:25.216050",
    "ds": "reanalysis-era5-complete",
+   "fid": "1tbDBZIy97iaSOHJg2MZg8vLRn-KC7yYb",
    "fin": "2026-12-19T23:54:05.433419",
    "md5": "1a7aa9076b343e56db1ce82afbe28fc6",
+   "pulled": true,
    "req": {
     "area": "37.5/60.5/23.5/78",
     "class": "ea",
