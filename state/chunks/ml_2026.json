@@ -217,10 +217,10 @@
 "size":343493478,
 "md5":"a84d24b1ef71a5c99436f5bdf7d72c84",
 "fin":"2026-12-21T01:26:12Z",
-"terr":"2026-12-22T13:12:58Z MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry",
+"terr":"2026-12-22T20:07:17Z Drive chunk upload failed repeatedly",
 "rid":"aa7c3c2d-defc-4d96-a470-330d6319fa1d",
 "chk":"2026-12-21T01:26:11Z",
-"tatt":2
+"tatt":3
 },
 "ml:2026-01-18":{
 "s":"failed",
