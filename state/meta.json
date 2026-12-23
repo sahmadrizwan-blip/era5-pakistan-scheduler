@@ -6878,8 +6878,10 @@
    },
    "created": "2026-12-20T19:04:36.140361",
    "ds": "reanalysis-era5-pressure-levels",
+   "fid": "1GI9j9gEsQixL1oJzTFWFcKUdyr1deVNZ",
    "fin": null,
    "md5": "d7ea10161857e9737d2b4c0e7011072c",
+   "pulled": true,
    "req": {
     "area": [
      37.5,
@@ -21831,8 +21833,10 @@
    },
    "created": "2026-12-20T19:04:44.069746",
    "ds": "reanalysis-era5-complete",
+   "fid": "1clNRHsMeOBE1i5E1KMy0rHjRKRAuiUSM",
    "fin": null,
    "md5": "c1ce67f806a3efabef524d5fb7d82c30",
+   "pulled": true,
    "req": {
     "area": "37.5/60.5/23.5/78",
     "class": "ea",

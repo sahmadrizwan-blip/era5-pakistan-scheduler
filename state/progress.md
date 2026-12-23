@@ -1,6 +1,6 @@
 # ERA5 Pakistan download progress
 
-_Updated 2026-12-22T20:13:29Z -- storage: **drive**, period 1940-01 .. 2026-11 (newest_year_first)_
+_Updated 2026-12-23T00:32:38Z -- storage: **drive**, period 1940-01 .. 2026-11 (newest_year_first)_
 
 | dataset | planned chunks | done | covered by earlier requests | in flight | ready | failed (retrying) | dead | split | volume done |
 |---|---|---|---|---|---|---|---|---|---|
