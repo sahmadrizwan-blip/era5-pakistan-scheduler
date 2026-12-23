@@ -1307,18 +1307,16 @@
 "err":"transfer failed repeatedly: MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry"
 },
 "pl:2026-02:g07":{
-"s":"failed",
-"att":3,
+"s":"submitted",
+"att":4,
 "cov_checked":true,
-"sub":"2026-12-20T19:04:43Z",
+"sub":"2026-12-23T14:24:01Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-17/9d19297301fe7b95017f7138aca71525.grib",
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
 "fin":"2026-12-20T22:04:31Z",
 "terr":"2026-12-22T13:12:09Z Drive chunk upload failed repeatedly",
-"chk":"2026-12-20T22:04:31Z",
-"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
-"retry_at":"2026-12-22T19:12:09Z"
+"rid":"cbfa27d8-b29f-4c15-8b84-ad6f4f791cc3"
 },
 "pl:2026-03:g00":{
 "s":"failed",
@@ -1335,7 +1333,7 @@
 "retry_at":"2026-12-23T10:35:38Z"
 },
 "pl:2026-03:g01":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-21T01:50:47Z",
@@ -1343,10 +1341,10 @@
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
 "fin":"2026-12-21T07:37:58Z",
-"terr":"2026-12-23T06:42:32Z Drive chunk upload failed repeatedly",
-"rid":"2be5cd7a-1c24-49a5-95f0-1d38ee4028f7",
+"terr":"2026-12-23T14:17:58Z MD5 mismatch (a372d26e833cb682590e9fd8757a2a71 != 9e1ac14f2acf3e139196c3b13598d70b); deleted, will retry",
 "chk":"2026-12-21T07:37:57Z",
-"tatt":4
+"err":"transfer failed repeatedly: MD5 mismatch (a372d26e833cb682590e9fd8757a2a71 != 9e1ac14f2acf3e139196c3b13598d70b); deleted, will retry",
+"retry_at":"2026-12-23T18:17:58Z"
 },
 "pl:2026-03:g02":{
 "s":"ready",
@@ -1357,10 +1355,10 @@
 "size":451569312,
 "md5":"4750e334a1fd00585efcd9072612b1b9",
 "fin":"2026-12-22T05:18:27Z",
-"terr":"2026-12-23T00:32:38Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-23T14:23:52Z MD5 mismatch (7de496837ad1394370301749611e0126 != 4750e334a1fd00585efcd9072612b1b9); deleted, will retry",
 "rid":"6876536d-3416-4e34-9e93-50736ca7ab6b",
 "chk":"2026-12-22T05:18:26Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-03:g03":{
 "s":"failed",
