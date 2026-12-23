@@ -195,16 +195,17 @@
 "err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "ml:2026-01-16":{
-"s":"submitted",
+"s":"ready",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-23T14:24:08Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-17/7be5653878c9bd4b3bd2ec312ac6cc0e.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-23/9a8a3b40ab4fe1fb535ca5dc64cdd92a.grib",
 "size":344719719,
 "md5":"bfcf1c79d804431e79d651b39ad3f391",
-"fin":"2026-12-20T07:31:18Z",
+"fin":"2026-12-23T20:03:39Z",
 "terr":"2026-12-22T05:19:32Z MD5 mismatch (43f795a3ed8dc01e9994facaf607be1b != bfcf1c79d804431e79d651b39ad3f391); deleted, will retry",
-"rid":"c0955be6-b94a-49a0-9199-65cc796973af"
+"rid":"c0955be6-b94a-49a0-9199-65cc796973af",
+"chk":"2026-12-23T20:03:38Z"
 },
 "ml:2026-01-17":{
 "s":"dead",
@@ -220,21 +221,19 @@
 "err":"transfer failed repeatedly: MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry"
 },
 "ml:2026-01-18":{
-"s":"failed",
-"att":2,
+"s":"submitted",
+"att":3,
 "cov_checked":true,
-"sub":"2026-12-20T19:04:51Z",
+"sub":"2026-12-23T20:27:39Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-3/2026-12-18/781d6f30520df5d51eb36f050eabcb0c.grib",
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-20T22:04:31Z",
 "terr":"2026-12-22T13:06:15Z Drive chunk upload failed repeatedly",
-"chk":"2026-12-20T22:04:30Z",
-"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
-"retry_at":"2026-12-22T17:06:15Z"
+"rid":"eb884a33-372c-4e06-8ed4-bbb95ec4ecd1"
 },
 "ml:2026-01-19":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-22T00:10:50Z",
@@ -242,10 +241,10 @@
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
 "fin":"2026-12-22T05:18:26Z",
-"terr":"2026-12-23T14:23:17Z Drive chunk upload failed repeatedly",
-"rid":"bd51947d-c2ec-4c43-8570-637d567d5f70",
+"terr":"2026-12-23T20:21:23Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-22T05:18:26Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-24T00:21:23Z"
 },
 "ml:2026-01-20":{
 "s":"failed",
