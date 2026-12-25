@@ -1307,7 +1307,7 @@
 "err":"transfer failed repeatedly: MD5 mismatch (365dcf93e29445a4458e4ac9b74d665a != 71119fb234c32478e16db7ecf0f39e96); deleted, will retry"
 },
 "pl:2026-02:g07":{
-"s":"ready",
+"s":"dead",
 "att":4,
 "cov_checked":true,
 "sub":"2026-12-23T14:24:01Z",
@@ -1315,10 +1315,9 @@
 "size":407869056,
 "md5":"d7ea10161857e9737d2b4c0e7011072c",
 "fin":"2026-12-23T20:03:40Z",
-"terr":"2026-12-25T00:38:59Z MD5 mismatch (7103ae7d865dc8d1302ab990365fd110 != d7ea10161857e9737d2b4c0e7011072c); deleted, will retry",
-"rid":"cbfa27d8-b29f-4c15-8b84-ad6f4f791cc3",
+"terr":"2026-12-25T07:31:10Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-23T20:03:39Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly"
 },
 "pl:2026-03:g00":{
 "s":"ready",
@@ -1329,10 +1328,10 @@
 "size":451569312,
 "md5":"cd735f64ec922310567808c946af0172",
 "fin":"2026-12-24T06:59:05Z",
-"terr":"2026-12-25T00:44:53Z MD5 mismatch (563cb8a1ffc0c1055bf6762a7f70f86a != cd735f64ec922310567808c946af0172); deleted, will retry",
+"terr":"2026-12-25T07:32:56Z MD5 mismatch (563cb8a1ffc0c1055bf6762a7f70f86a != cd735f64ec922310567808c946af0172); deleted, will retry",
 "rid":"460f0d25-48d3-4228-9a08-883a652a9a92",
 "chk":"2026-12-24T06:59:04Z",
-"tatt":3
+"tatt":4
 },
 "pl:2026-03:g01":{
 "s":"ready",
@@ -1343,22 +1342,23 @@
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
 "fin":"2026-12-24T20:26:38Z",
-"terr":"2026-12-25T00:45:56Z MD5 mismatch (a372d26e833cb682590e9fd8757a2a71 != 9e1ac14f2acf3e139196c3b13598d70b); deleted, will retry",
+"terr":"2026-12-25T07:39:00Z MD5 mismatch (a372d26e833cb682590e9fd8757a2a71 != 9e1ac14f2acf3e139196c3b13598d70b); deleted, will retry",
 "rid":"7d144360-192e-4c6e-bc9e-c955c09d0e9b",
 "chk":"2026-12-24T20:26:38Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-03:g02":{
-"s":"submitted",
+"s":"ready",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-25T00:46:06Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-19/8cc7f52ff48225459e5da8010594e03e.grib",
 "size":451569312,
 "md5":"4750e334a1fd00585efcd9072612b1b9",
-"fin":"2026-12-22T05:18:27Z",
+"fin":"2026-12-25T07:19:40Z",
 "terr":"2026-12-24T14:50:36Z MD5 mismatch (7de496837ad1394370301749611e0126 != 4750e334a1fd00585efcd9072612b1b9); deleted, will retry",
-"rid":"028623a3-d7a2-4b83-a176-1af0dc176cf8"
+"rid":"028623a3-d7a2-4b83-a176-1af0dc176cf8",
+"chk":"2026-12-25T07:19:40Z"
 },
 "pl:2026-03:g03":{
 "s":"failed",
