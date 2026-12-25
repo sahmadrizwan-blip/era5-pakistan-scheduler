@@ -221,7 +221,7 @@
 "err":"transfer failed repeatedly: MD5 mismatch (c65f7689430294c9c502fb0f942a56e1 != a84d24b1ef71a5c99436f5bdf7d72c84); deleted, will retry"
 },
 "ml:2026-01-18":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-23T20:27:39Z",
@@ -229,10 +229,10 @@
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-24T06:59:02Z",
-"terr":"2026-12-25T07:32:00Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
-"rid":"eb884a33-372c-4e06-8ed4-bbb95ec4ecd1",
+"terr":"2026-12-25T15:10:17Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-24T06:59:02Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-25T21:10:17Z"
 },
 "ml:2026-01-19":{
 "s":"ready",
@@ -243,10 +243,10 @@
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
 "fin":"2026-12-24T20:26:37Z",
-"terr":"2026-12-25T07:38:32Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-25T15:16:59Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
 "rid":"e39b3386-44d9-4a6d-ac64-57b607723c97",
 "chk":"2026-12-24T20:26:37Z",
-"tatt":2
+"tatt":3
 },
 "ml:2026-01-20":{
 "s":"ready",
@@ -261,5 +261,12 @@
 "rid":"77136a4c-c9b8-43f6-8cca-d25629900d86",
 "chk":"2026-12-25T07:19:39Z",
 "tatt":1
+},
+"ml:2026-01-21":{
+"s":"submitted",
+"att":1,
+"cov_checked":true,
+"rid":"b0e6efb8-57f9-43ce-ae52-41dfcb2e77e9",
+"sub":"2026-12-25T15:22:46Z"
 }
 }
