@@ -1342,10 +1342,10 @@
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
 "fin":"2026-12-24T20:26:38Z",
-"terr":"2026-12-25T15:22:27Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-25T20:51:27Z Drive chunk upload failed repeatedly",
 "rid":"7d144360-192e-4c6e-bc9e-c955c09d0e9b",
 "chk":"2026-12-24T20:26:38Z",
-"tatt":3
+"tatt":4
 },
 "pl:2026-03:g02":{
 "s":"ready",
@@ -1361,15 +1361,23 @@
 "chk":"2026-12-25T07:19:40Z"
 },
 "pl:2026-03:g03":{
-"s":"submitted",
+"s":"ready",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-25T15:22:37Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-19/f0f9fabde3388f74daf71c014b6ba66a.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-25/960d91e5cbda3d67810fcf5a6a1c89ba.grib",
 "size":451569312,
 "md5":"fd61b06d14b8fdbff44aaeda11b0f068",
-"fin":"2026-12-20T01:38:53Z",
+"fin":"2026-12-25T20:27:44Z",
 "terr":"2026-12-21T07:52:15Z Drive chunk upload failed repeatedly",
-"rid":"05982591-07e9-41ed-8732-d70438d7b5a8"
+"rid":"05982591-07e9-41ed-8732-d70438d7b5a8",
+"chk":"2026-12-25T20:27:44Z"
+},
+"pl:2026-03:g04":{
+"s":"submitted",
+"att":1,
+"cov_checked":true,
+"rid":"afad04e3-bf89-4b9c-8b45-8bbef360a3f2",
+"sub":"2026-12-25T20:51:36Z"
 }
 }
