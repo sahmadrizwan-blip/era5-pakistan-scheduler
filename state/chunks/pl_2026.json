@@ -1334,7 +1334,7 @@
 "retry_at":"2026-12-25T21:16:12Z"
 },
 "pl:2026-03:g01":{
-"s":"ready",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-24T15:02:48Z",
@@ -1342,10 +1342,10 @@
 "size":451569312,
 "md5":"9e1ac14f2acf3e139196c3b13598d70b",
 "fin":"2026-12-24T20:26:38Z",
-"terr":"2026-12-25T20:51:27Z Drive chunk upload failed repeatedly",
-"rid":"7d144360-192e-4c6e-bc9e-c955c09d0e9b",
+"terr":"2026-12-26T00:50:38Z Drive chunk upload failed repeatedly",
 "chk":"2026-12-24T20:26:38Z",
-"tatt":4
+"err":"transfer failed repeatedly: Drive chunk upload failed repeatedly",
+"retry_at":"2026-12-26T06:50:38Z"
 },
 "pl:2026-03:g02":{
 "s":"ready",
@@ -1378,6 +1378,7 @@
 "att":1,
 "cov_checked":true,
 "rid":"afad04e3-bf89-4b9c-8b45-8bbef360a3f2",
-"sub":"2026-12-25T20:51:36Z"
+"sub":"2026-12-25T20:51:36Z",
+"chk":"2026-12-26T00:25:22Z"
 }
 }
