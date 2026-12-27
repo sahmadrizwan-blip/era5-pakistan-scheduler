@@ -229,10 +229,10 @@
 "size":343857708,
 "md5":"c1ce67f806a3efabef524d5fb7d82c30",
 "fin":"2026-12-26T13:34:46Z",
-"terr":"2026-12-27T02:27:33Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-27T16:35:59Z MD5 mismatch (5a1f15a1c485694a40f573eae10ba8c0 != c1ce67f806a3efabef524d5fb7d82c30); deleted, will retry",
 "rid":"5a9f274e-d8d2-46bd-b2c7-900c8d8a24cc",
 "chk":"2026-12-26T13:34:44Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-19":{
 "s":"ready",
@@ -243,22 +243,23 @@
 "size":343226376,
 "md5":"f3fd966b1ce165dc355f80f47fe267ad",
 "fin":"2026-12-26T18:36:32Z",
-"terr":"2026-12-27T02:34:12Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-27T16:42:02Z MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry",
 "rid":"fd7e4494-bd5a-4f94-93c1-2235be791eec",
 "chk":"2026-12-26T18:36:32Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-20":{
-"s":"submitted",
+"s":"ready",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-27T09:33:45Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-25/17b7fdcc876165db18dd25e4fbd893f5.grib",
 "size":342546480,
 "md5":"1a7aa9076b343e56db1ce82afbe28fc6",
-"fin":"2026-12-25T07:19:39Z",
+"fin":"2026-12-27T16:27:14Z",
 "terr":"2026-12-26T22:42:22Z Drive chunk upload failed repeatedly",
-"rid":"3882f2c7-1e9e-42cc-88b5-7565d215db49"
+"rid":"3882f2c7-1e9e-42cc-88b5-7565d215db49",
+"chk":"2026-12-27T16:27:12Z"
 },
 "ml:2026-01-21":{
 "s":"failed",
@@ -284,7 +285,9 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-26/5b8e30ac293342f0e71c1d7fc79a58d9.grib",
 "size":347330034,
 "md5":"a261eef446e284164e0b64509bbfa97",
-"fin":"2026-12-27T02:12:16Z"
+"fin":"2026-12-27T02:12:16Z",
+"terr":"2026-12-27T16:42:56Z MD5 mismatch (6c9a08dc4ffbed62538929d4754dcab4 != a261eef446e284164e0b64509bbfa97); deleted, will retry",
+"tatt":1
 },
 "ml:2026-01-23":{
 "s":"ready",
@@ -296,6 +299,8 @@
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-27/8f3312eb193838a2262882e714610d42.grib",
 "size":346666326,
 "md5":"79036f6adb89c807d7b6e85f7ccebca",
-"fin":"2026-12-27T09:09:44Z"
+"fin":"2026-12-27T09:09:44Z",
+"terr":"2026-12-27T16:48:58Z MD5 mismatch (eee07abdc677312d039d6f6c23f72241 != 79036f6adb89c807d7b6e85f7ccebca); deleted, will retry",
+"tatt":1
 }
 }
