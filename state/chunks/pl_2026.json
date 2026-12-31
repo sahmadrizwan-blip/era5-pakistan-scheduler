@@ -1354,10 +1354,10 @@
 "size":451569312,
 "md5":"4750e334a1fd00585efcd9072612b1b9",
 "fin":"2026-12-29T09:50:23Z",
-"terr":"2026-12-30T18:52:26Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-31T00:23:28Z Drive chunk upload failed repeatedly",
 "rid":"125fca6a-1480-4709-b79c-d70bdd0dcb96",
 "chk":"2026-12-29T09:50:22Z",
-"tatt":2
+"tatt":3
 },
 "pl:2026-03:g03":{
 "s":"ready",
@@ -1368,10 +1368,10 @@
 "size":451569312,
 "md5":"fd61b06d14b8fdbff44aaeda11b0f068",
 "fin":"2026-12-29T17:40:17Z",
-"terr":"2026-12-30T18:58:14Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-31T00:29:20Z Drive chunk upload failed repeatedly",
 "rid":"e669624e-1c27-429d-afdb-41e01a5daa47",
 "chk":"2026-12-29T17:40:16Z",
-"tatt":2
+"tatt":3
 },
 "pl:2026-03:g04":{
 "s":"ready",
@@ -1382,10 +1382,10 @@
 "size":451569312,
 "md5":"2b24274c920879a88cca44600e797368",
 "fin":"2026-12-30T11:04:13Z",
-"terr":"2026-12-30T18:59:35Z MD5 mismatch (1ab960c0c5cadbb909b14eca2e2023ab != 2b24274c920879a88cca44600e797368); deleted, will retry",
+"terr":"2026-12-31T00:35:25Z Drive chunk upload failed repeatedly",
 "rid":"5ad73ba9-ee21-4c38-bd72-21f8c86257ee",
 "chk":"2026-12-30T11:04:12Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-03:g05":{
 "s":"ready",
@@ -1396,22 +1396,24 @@
 "size":367208992,
 "md5":"5af739ea1e83b5a5aa4aed5f777f0d66",
 "fin":"2026-12-30T18:38:33Z",
-"terr":"2026-12-30T18:59:56Z MD5 mismatch (60290782c6ed36f3ea632608717be70d != 5af739ea1e83b5a5aa4aed5f777f0d66); deleted, will retry",
+"terr":"2026-12-31T00:36:03Z MD5 mismatch (60290782c6ed36f3ea632608717be70d != 5af739ea1e83b5a5aa4aed5f777f0d66); deleted, will retry",
 "rid":"78a11012-bba5-4602-996b-9132b6e72412",
 "chk":"2026-12-30T18:38:32Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-03:g06":{
-"s":"submitted",
+"s":"ready",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-30T19:00:04Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-27/a11d0bc2a69e2281b206ac6ec927cbe4.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-30/9dbf7327f72f40ea59657e44bf95446f.grib",
 "size":377667000,
 "md5":"9f36436436d994b4c2afd62a2ff05aa3",
-"fin":"2026-12-27T09:09:44Z",
-"terr":"2026-12-29T23:12:54Z Drive chunk upload failed repeatedly",
-"rid":"5474852d-2b63-4757-a5b3-4b4cfe343d7c"
+"fin":"2026-12-31T00:17:05Z",
+"terr":"2026-12-31T00:42:19Z Drive chunk upload failed repeatedly",
+"rid":"5474852d-2b63-4757-a5b3-4b4cfe343d7c",
+"chk":"2026-12-31T00:17:05Z",
+"tatt":1
 },
 "pl:2026-03:g07":{
 "s":"failed",

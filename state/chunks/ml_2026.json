@@ -247,18 +247,18 @@
 "err":"transfer failed repeatedly: MD5 mismatch (13b83ff0006e8dbb558a60417b7f167c != f3fd966b1ce165dc355f80f47fe267ad); deleted, will retry"
 },
 "ml:2026-01-20":{
-"s":"submitted",
+"s":"failed",
 "att":3,
 "cov_checked":true,
 "sub":"2026-12-30T11:07:35Z",
-"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-25/17b7fdcc876165db18dd25e4fbd893f5.grib",
+"url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-1/2026-12-30/9535e1933ffc8e10c970fbe51adfb79c.grib",
 "size":342546480,
 "md5":"1a7aa9076b343e56db1ce82afbe28fc6",
-"fin":"2026-12-27T16:27:14Z",
-"terr":"2026-12-29T23:18:33Z Drive chunk upload failed repeatedly",
-"tatt":4,
-"rid":"6baed79f-35c1-4c2f-95a4-c416c9aa7cd1",
-"chk":"2026-12-30T18:38:32Z"
+"fin":"2026-12-31T00:17:04Z",
+"terr":"2026-12-31T00:36:52Z MD5 mismatch (3ca03160dc92960a4859e4d67581e509 != 1a7aa9076b343e56db1ce82afbe28fc6); deleted, will retry",
+"chk":"2026-12-31T00:17:04Z",
+"err":"transfer failed repeatedly: MD5 mismatch (3ca03160dc92960a4859e4d67581e509 != 1a7aa9076b343e56db1ce82afbe28fc6); deleted, will retry",
+"retry_at":"2026-12-31T06:36:52Z"
 },
 "ml:2026-01-21":{
 "s":"ready",
@@ -269,10 +269,10 @@
 "size":344634732,
 "md5":"19d9d81f79eec83b7fd1271780ba1b8f",
 "fin":"2026-12-29T09:50:22Z",
-"terr":"2026-12-30T18:45:12Z Drive chunk upload failed repeatedly",
+"terr":"2026-12-31T00:18:02Z MD5 mismatch (da69b8abc3ea11609c03e9cc95ff5519 != 19d9d81f79eec83b7fd1271780ba1b8f); deleted, will retry",
 "rid":"fb132868-0c83-46c6-b2d4-808476ee1664",
 "chk":"2026-12-29T09:50:21Z",
-"tatt":3
+"tatt":4
 },
 "ml:2026-01-22":{
 "s":"ready",
@@ -283,10 +283,10 @@
 "size":347330034,
 "md5":"a261eef446e284164e0b64509bbfa97",
 "fin":"2026-12-30T11:04:12Z",
-"terr":"2026-12-30T18:59:03Z MD5 mismatch (6c9a08dc4ffbed62538929d4754dcab4 != a261eef446e284164e0b64509bbfa97); deleted, will retry",
+"terr":"2026-12-31T00:29:53Z MD5 mismatch (6c9a08dc4ffbed62538929d4754dcab4 != a261eef446e284164e0b64509bbfa97); deleted, will retry",
 "rid":"b2aa2b7a-576f-4a6f-ae85-073cc5003523",
 "chk":"2026-12-30T11:04:11Z",
-"tatt":1
+"tatt":2
 },
 "ml:2026-01-23":{
 "s":"failed",
