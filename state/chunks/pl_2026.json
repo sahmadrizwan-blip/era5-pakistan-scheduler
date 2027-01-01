@@ -1367,10 +1367,10 @@
 "size":451569312,
 "md5":"fd61b06d14b8fdbff44aaeda11b0f068",
 "fin":"2027-01-01T02:22:44Z",
-"terr":"2027-01-01T10:13:48Z MD5 mismatch (898266c5aad9378102d2eeeba1589ddd != fd61b06d14b8fdbff44aaeda11b0f068); deleted, will retry",
+"terr":"2027-01-01T18:17:35Z Drive chunk upload failed repeatedly",
 "rid":"38737568-db62-471a-9abe-b4cfb8d5d089",
 "chk":"2027-01-01T02:22:44Z",
-"tatt":2
+"tatt":3
 },
 "pl:2026-03:g04":{
 "s":"ready",
@@ -1381,22 +1381,24 @@
 "size":451569312,
 "md5":"2b24274c920879a88cca44600e797368",
 "fin":"2027-01-01T09:59:37Z",
-"terr":"2027-01-01T10:15:59Z MD5 mismatch (1ab960c0c5cadbb909b14eca2e2023ab != 2b24274c920879a88cca44600e797368); deleted, will retry",
+"terr":"2027-01-01T18:23:32Z Drive chunk upload failed repeatedly",
 "rid":"319fd57d-2bc3-4ef1-bd17-db62f681f450",
 "chk":"2027-01-01T09:59:37Z",
-"tatt":1
+"tatt":2
 },
 "pl:2026-03:g05":{
-"s":"submitted",
+"s":"ready",
 "att":3,
 "cov_checked":true,
 "sub":"2027-01-01T10:16:08Z",
 "url":"https://object-store.os-api.cci2.ecmwf.int:443/cci2-prod-cache-2/2026-12-30/7245c45014c1cd678e82dd5bfcc32ca0.grib",
 "size":367208992,
 "md5":"5af739ea1e83b5a5aa4aed5f777f0d66",
-"fin":"2026-12-30T18:38:33Z",
-"terr":"2026-12-31T21:48:50Z MD5 mismatch (60290782c6ed36f3ea632608717be70d != 5af739ea1e83b5a5aa4aed5f777f0d66); deleted, will retry",
-"rid":"7a6de33b-b814-473a-8937-1c7925cdcf5c"
+"fin":"2027-01-01T18:03:32Z",
+"terr":"2027-01-01T18:29:26Z Drive chunk upload failed repeatedly",
+"rid":"7a6de33b-b814-473a-8937-1c7925cdcf5c",
+"chk":"2027-01-01T18:03:31Z",
+"tatt":1
 },
 "pl:2026-03:g06":{
 "s":"failed",
@@ -1413,7 +1415,7 @@
 "retry_at":"2027-01-01T06:23:46Z"
 },
 "pl:2026-03:g07":{
-"s":"ready",
+"s":"failed",
 "att":2,
 "cov_checked":true,
 "sub":"2026-12-31T07:21:02Z",
@@ -1421,9 +1423,9 @@
 "size":451569312,
 "md5":"21b721c135e3d47ff7d31f0063137d34",
 "fin":"2026-12-31T15:34:37Z",
-"terr":"2027-01-01T10:07:02Z MD5 mismatch (46687a119abdf93760d6429a0f310efc != 21b721c135e3d47ff7d31f0063137d34); deleted, will retry",
-"rid":"1db18f29-a8c5-4938-be86-a30610651a6d",
+"terr":"2027-01-01T18:11:38Z MD5 mismatch (46687a119abdf93760d6429a0f310efc != 21b721c135e3d47ff7d31f0063137d34); deleted, will retry",
 "chk":"2026-12-31T15:34:37Z",
-"tatt":4
+"err":"transfer failed repeatedly: MD5 mismatch (46687a119abdf93760d6429a0f310efc != 21b721c135e3d47ff7d31f0063137d34); deleted, will retry",
+"retry_at":"2027-01-01T22:11:38Z"
 }
 }
